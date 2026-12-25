@@ -10,8 +10,8 @@ By Mr. Ehab Lotfy..
 _____
 
 
-
-
+TODO: Every compound should have a separate component containing tabs of:( a single md file with all info and a separate PDF).
+TODO: Every Arrow(reaction) should also have it's certain tabbing topology.
 
 
 
